@@ -1,0 +1,21 @@
+Encapsulation : it is nothing but wrapping the data (variables or methods) together as a single unit. encapsulation is also nothing but data hiding.
+
+defining the particular class variables are methods in a privating nature so that out side of the class no other class cannt be access these mehods
+
+Encapsulate means binding the data in a single unit means  we are hiding the data  and for security point of view we use encapsulation
+
+to access those variable we have to use getter and setter methods 
+
+Super keyword: If the parent class and child class having  with same variables and same methods in that case if i need to access the parent class variables
+and methods we have to use super keyword
+
+Constructors: The main purpose of the constructor is to initialize the object of the class 
+>> constructors will be autometically called during object creation 
+two types 1. Default constructor and parameterised constructor
+
+this keyword : it is used to return the object of the current class
+
+this keyword in Java represents the current instance of a class. It is mainly used to access other members of the same class. 
+With the help of this keyword, you can access methods, fields, and constructors of the same class within the class.
+
+polymorphism means one single task performing in multiple ways 

@@ -6,24 +6,28 @@ public class ReverseString {
 
 		// First method using for loop
 		String S = "Selenium";
-		/*
-		 *  System.out.println(s.rev); it wont work because s.rev class not available
-		 * in string class why because string is immutable // String rev = "";
-		 */
+		String rev = "";
 		
-//		  int len = S.length();
-//		  
-//		  for (int i = len-1; i>=0; i--) {
-//		  
-//		  rev = rev+S.charAt(i); }
-//		  
-//		  System.out.println(rev);
-//		 
+		//System.out.println(S.rev); 
+		
+		/*
+		 * it wont work because s.rev class not available in string class why because
+		 * string is immutable // String rev = "";
+		 */		 
+		
+		  int len = S.length();
+		  
+		  for (int i = len-1; i>=0; i--) {
+		  
+		  rev = rev+S.charAt(i); }
+		  
+		  System.out.println(rev);
+		 
 
 		// Second method using string buffer class:
 
-		StringBuffer sf = new StringBuffer(S);
-		System.out.println(sf.reverse());
+		//StringBuffer sf = new StringBuffer(S);
+		//System.out.println(sf.reverse());
 		
 		/*
 		 *  Rev function is working for StringBuffer because it is mutable in 
